@@ -10,5 +10,16 @@ export default defineConfig({
     tsConfigPaths({ projects: ["./tsconfig.json"] }),
     TanStackRouterVite(),
     viteReact(),
+    {
+      name: "fix-windows-mime-types",
+      configureServer(server) {
+        server.middlewares.use((req, res, next) => {
+          if (req.url?.endsWith(".tsx") || req.url?.endsWith(".ts")) {
+            res.setHeader("Content-Type", "application/javascript");
+          }
+          next();
+        });
+      },
+    },
   ],
 });

@@ -123,7 +123,7 @@ function Contato() {
               />
             </div>
 
-            <button type="submit" className="w-full rounded-md bg-gradient-electric px-6 py-3 font-semibold text-primary-foreground shadow-glow transition-transform hover:scale-[1.01]">
+            <button type="submit" className="w-full rounded-md bg-gradient-electric px-6 py-3 font-semibold text-primary-foreground shadow-glow transition-all duration-300 hover:brightness-110 hover:-translate-y-0.5 hover:shadow-[0_0_20px_rgba(0,212,255,0.3)] active:scale-95">
               Enviar via WhatsApp
             </button>
 

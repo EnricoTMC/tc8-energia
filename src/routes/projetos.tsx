@@ -41,7 +41,7 @@ function Projetos() {
       <section className="mx-auto max-w-7xl px-4 py-16">
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {projetos.map((p, i) => (
-            <article key={i} className="group overflow-hidden rounded-xl border border-border bg-card shadow-card">
+            <article key={i} className="group overflow-hidden rounded-xl border border-border bg-card shadow-card transition-all duration-300 hover:-translate-y-1 hover:border-primary/40 hover:shadow-lg hover:shadow-primary/5">
               <div className="relative aspect-[4/3] overflow-hidden">
                 <img src={p.img} alt={p.title} loading="lazy" width={1200} height={800}
                   className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110" />

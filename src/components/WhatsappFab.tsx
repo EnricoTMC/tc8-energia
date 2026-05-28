@@ -13,7 +13,7 @@ export function WhatsappFab() {
         target="_blank"
         rel="noreferrer"
         aria-label="WhatsApp"
-        className="relative grid h-14 w-14 place-items-center rounded-full bg-whatsapp text-white transition-transform hover:scale-105"
+        className="relative grid h-14 w-14 place-items-center rounded-full bg-whatsapp text-white transition-all duration-300 hover:scale-110 hover:-translate-y-1 active:scale-95 shadow-lg hover:shadow-xl hover:shadow-whatsapp/20"
       >
         <div className="absolute inset-0 rounded-full animate-radar" />
         <MessageCircle className="relative z-10 h-7 w-7" />

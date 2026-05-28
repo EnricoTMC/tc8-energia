@@ -30,7 +30,7 @@ function Servicos() {
       <section className="mx-auto max-w-7xl px-4 py-16">
         <div className="grid gap-8 md:grid-cols-2">
           {services.map((s) => (
-            <article key={s.slug} className="flex flex-col rounded-2xl border border-border bg-card p-7 shadow-card transition-colors hover:border-primary/50">
+            <article key={s.slug} className="flex flex-col rounded-2xl border border-border bg-card p-7 shadow-card transition-all duration-300 hover:-translate-y-1 hover:border-primary/40 hover:shadow-lg hover:shadow-primary/5">
               <div className="flex items-start gap-4">
                 <div className="grid h-12 w-12 flex-none place-items-center rounded-lg bg-gradient-electric text-primary-foreground shadow-glow">
                   <s.icon className="h-6 w-6" strokeWidth={2} />
@@ -51,9 +51,9 @@ function Servicos() {
               </ul>
 
               <a
-                href={`https://wa.me/5511000000000?text=Olá! Gostaria de um orçamento para: ${encodeURIComponent(s.title)}`}
+                href={`https://wa.me/5519974042973?text=Olá! Gostaria de um orçamento para: ${encodeURIComponent(s.title)}`}
                 target="_blank" rel="noreferrer"
-                className="mt-6 inline-flex w-fit items-center gap-2 rounded-md border border-primary/40 bg-primary/10 px-4 py-2 text-sm font-semibold text-primary hover:bg-primary/20"
+                className="mt-6 inline-flex w-fit items-center gap-2 rounded-md border border-primary/40 bg-primary/10 px-4 py-2 text-sm font-semibold text-primary transition-all duration-300 hover:bg-primary hover:text-primary-foreground hover:-translate-y-0.5 hover:shadow-sm active:scale-95"
               >
                 Solicitar orçamento
               </a>

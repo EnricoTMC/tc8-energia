@@ -37,11 +37,11 @@ function Index() {
               <a
                 href="https://wa.me/5519974042973"
                 target="_blank" rel="noreferrer"
-                className="inline-flex items-center gap-2 rounded-md border border-primary/50 bg-gradient-electric px-8 py-4 font-bold text-primary-foreground shadow-[inset_0_1px_1px_rgba(255,255,255,0.2),0_0_20px_rgba(0,212,255,0.2)] transition-all hover:brightness-110"
+                className="inline-flex items-center gap-2 rounded-md border border-primary/50 bg-gradient-electric px-8 py-4 font-bold text-primary-foreground shadow-[inset_0_1px_1px_rgba(255,255,255,0.2),0_0_20px_rgba(0,212,255,0.2)] transition-all duration-300 hover:brightness-110 hover:-translate-y-0.5 hover:shadow-[0_0_25px_rgba(0,212,255,0.4)] active:scale-95"
               >
                 Solicitar orçamento técnico <ArrowRight className="h-5 w-5" />
               </a>
-              <Link to="/contato" className="inline-flex items-center gap-2 rounded-md border border-border bg-surface/50 backdrop-blur-sm px-8 py-4 font-bold text-foreground transition-all hover:border-primary hover:bg-surface">
+              <Link to="/contato" className="inline-flex items-center gap-2 rounded-md border border-border bg-surface/50 backdrop-blur-sm px-8 py-4 font-bold text-foreground transition-all duration-300 hover:border-primary hover:bg-surface hover:-translate-y-0.5 hover:shadow-sm active:scale-95">
                 Falar com especialista
               </Link>
             </div>
@@ -115,21 +115,21 @@ function Index() {
       </section>
 
       {/* PREMIUM FEATURED SERVICE: PAINÉIS ELÉTRICOS */}
-      <section className="border-y border-border/40 bg-[#0B0E14] relative overflow-hidden">
+      <section className="border-y border-border/40 bg-surface/50 relative overflow-hidden">
         {/* Subtle blueprint background specifically for this section */}
         <div className="absolute inset-0 blueprint-grid opacity-10 pointer-events-none" />
-        <div className="absolute inset-0 bg-gradient-to-b from-transparent to-[#050505]/80 pointer-events-none" />
+        <div className="absolute inset-0 bg-gradient-to-b from-transparent to-background/50 pointer-events-none" />
         
         <div className="mx-auto max-w-7xl px-4 py-24 relative z-10">
           <div className="mb-12 text-center">
             <span className="text-xs font-bold uppercase tracking-widest text-primary">Especialidade Premium</span>
-            <h2 className="mt-2 font-display text-3xl font-bold md:text-4xl text-foreground drop-shadow-lg">
+            <h2 className="mt-2 font-display text-3xl font-bold md:text-4xl text-foreground">
               Montagem de Painéis Elétricos
             </h2>
           </div>
 
           {/* Premium Service Card */}
-          <div className="group relative overflow-hidden rounded-sm border border-border/50 bg-[#080A0F] shadow-[0_8px_30px_rgba(0,0,0,0.5)] transition-all duration-500 hover:border-primary/40 hover:shadow-[0_8px_40px_rgba(0,43,91,0.5)]">
+          <div className="group relative overflow-hidden rounded-sm border border-border bg-card shadow-card transition-all duration-500 hover:border-primary/40 hover:shadow-glow">
             <div className="absolute inset-0 bg-gradient-to-br from-primary/5 via-transparent to-transparent opacity-0 transition-opacity duration-700 group-hover:opacity-100 pointer-events-none" />
             
             <div className="grid lg:grid-cols-12 min-h-[500px]">
@@ -157,7 +157,7 @@ function Index() {
                   ))}
                 </div>
 
-                <div className="mt-12 pt-8 border-t border-white/5 grid grid-cols-2 sm:grid-cols-4 gap-4">
+                <div className="mt-12 pt-8 border-t border-border grid grid-cols-2 sm:grid-cols-4 gap-4">
                   <div className="flex flex-col gap-1.5">
                     <ShieldCheck className="h-5 w-5 text-primary opacity-80" />
                     <span className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground">NR-10</span>
@@ -192,8 +192,8 @@ function Index() {
                 />
                 
                 {/* Overlay gradient from left for seamless blending on desktop */}
-                <div className="hidden lg:block absolute inset-y-0 left-0 w-16 bg-gradient-to-r from-[#080A0F] to-transparent z-10" />
-                <div className="lg:hidden absolute inset-x-0 top-0 h-16 bg-gradient-to-b from-[#080A0F] to-transparent z-10" />
+                <div className="hidden lg:block absolute inset-y-0 left-0 w-16 bg-gradient-to-r from-card to-transparent z-10" />
+                <div className="lg:hidden absolute inset-x-0 top-0 h-16 bg-gradient-to-b from-card to-transparent z-10" />
               </div>
             </div>
           </div>
@@ -208,7 +208,7 @@ function Index() {
           </div>
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {services.slice(1, 5).map((s) => (
-              <div key={s.slug} className="group relative overflow-hidden rounded-sm border border-border bg-background p-6 transition-all hover:border-primary/30 hover:bg-surface/50">
+              <div key={s.slug} className="group relative overflow-hidden rounded-sm border border-border bg-background p-6 transition-all duration-300 hover:-translate-y-1 hover:border-primary/40 hover:shadow-lg hover:shadow-primary/5">
                 <s.icon className="h-8 w-8 text-muted-foreground transition-colors group-hover:text-primary" strokeWidth={1.5} />
                 <h3 className="mt-4 font-display text-lg font-bold text-foreground">{s.title}</h3>
                 <p className="mt-2 text-sm text-muted-foreground/80">{s.summary}</p>
@@ -240,7 +240,7 @@ function Index() {
             { step: '03', title: 'Execução', desc: 'Instalação monitorada com equipe técnica certificada.' },
             { step: '04', title: 'Comissionamento', desc: 'Testes de carga, laudos (ART) e entrega final.' },
           ].map((w, i) => (
-            <div key={w.step} className="relative z-10 bg-background pt-8 pb-4 px-4 border border-border rounded-sm shadow-card text-center group hover:border-primary/50 transition-colors">
+            <div key={w.step} className="relative z-10 bg-background pt-8 pb-4 px-4 border border-border rounded-sm shadow-card text-center group transition-all duration-300 hover:-translate-y-1 hover:border-primary/50 hover:shadow-lg hover:shadow-primary/5">
               <div className="absolute -top-5 left-1/2 -translate-x-1/2 w-10 h-10 rounded-full bg-surface border-2 border-primary text-primary flex items-center justify-center font-bold text-sm shadow-[0_0_15px_rgba(0,212,255,0.3)]">
                 {w.step}
               </div>
@@ -291,7 +291,7 @@ function Index() {
           </p>
           <div className="mt-10 flex flex-wrap justify-center gap-4">
             <a href="https://wa.me/5519974042973" target="_blank" rel="noreferrer"
-              className="rounded-md border border-primary/30 bg-gradient-electric px-8 py-4 font-bold text-primary-foreground shadow-[inset_0_1px_1px_rgba(255,255,255,0.2)] transition-all hover:brightness-110">
+              className="rounded-md border border-primary/30 bg-gradient-electric px-8 py-4 font-bold text-primary-foreground shadow-[inset_0_1px_1px_rgba(255,255,255,0.2)] transition-all duration-300 hover:brightness-110 hover:-translate-y-0.5 hover:shadow-[0_0_25px_rgba(0,212,255,0.4)] active:scale-95">
               Agendar Reunião Técnica
             </a>
           </div>

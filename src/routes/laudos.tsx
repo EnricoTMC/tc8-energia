@@ -40,7 +40,7 @@ function Laudos() {
       <section className="mx-auto max-w-7xl px-4 py-16">
         <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
           {tipos.map((t) => (
-            <div key={t.title} className="rounded-xl border border-border bg-card p-6 shadow-card">
+            <div key={t.title} className="rounded-xl border border-border bg-card p-6 shadow-card transition-all duration-300 hover:-translate-y-1 hover:border-primary/40 hover:shadow-lg hover:shadow-primary/5">
               <div className="grid h-11 w-11 place-items-center rounded-md bg-primary/10 text-primary">
                 <t.icon className="h-5 w-5" />
               </div>

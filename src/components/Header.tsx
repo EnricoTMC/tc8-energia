@@ -37,7 +37,7 @@ export function Header() {
             href="https://wa.me/5519974042973"
             target="_blank"
             rel="noreferrer"
-            className="inline-flex items-center justify-center rounded-md border border-primary/30 bg-gradient-electric px-5 py-2 text-sm font-semibold text-primary-foreground shadow-[inset_0_1px_1px_rgba(255,255,255,0.2)] transition-all hover:border-primary/60 hover:brightness-110"
+            className="inline-flex items-center justify-center rounded-md border border-primary/30 bg-gradient-electric px-5 py-2 text-sm font-semibold text-primary-foreground shadow-[inset_0_1px_1px_rgba(255,255,255,0.2)] transition-all duration-300 hover:border-primary/60 hover:brightness-110 hover:-translate-y-0.5 hover:shadow-[0_0_20px_rgba(0,212,255,0.3)] active:scale-95"
           >
             Orçamento Técnico
           </a>
@@ -65,7 +65,7 @@ export function Header() {
             ))}
             <a
               href="https://wa.me/5519974042973"
-              className="mt-2 rounded-md border border-primary/30 bg-gradient-electric px-4 py-3 text-center text-sm font-semibold text-primary-foreground shadow-[inset_0_1px_1px_rgba(255,255,255,0.2)]"
+              className="mt-2 rounded-md border border-primary/30 bg-gradient-electric px-4 py-3 text-center text-sm font-semibold text-primary-foreground shadow-[inset_0_1px_1px_rgba(255,255,255,0.2)] transition-all duration-300 hover:brightness-110 active:scale-95"
             >
               Solicitar Orçamento
             </a>
