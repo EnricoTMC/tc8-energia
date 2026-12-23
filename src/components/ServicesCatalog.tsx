@@ -54,11 +54,6 @@ export function ServicesCatalog() {
               <div>
                 <h3>{service.title}</h3>
                 <p>{service.description}</p>
-                <ul className="service-items">
-                  {service.tags.map((tag) => (
-                    <li key={tag}>{tag}</li>
-                  ))}
-                </ul>
               </div>
               <a
                 className="service-link"
